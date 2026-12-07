@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "label": "2026-12-07",
+  "closed_ts": "2026-12-07T00:40:00.290Z",
+  "tree": "RFC 6962, SHA-256",
+  "leaf": "RFC 8785 canonical JSON of {head_hash, head_seq, tenant}, one per workspace, sorted by leaf hash",
+  "size": 1,
+  "root": "2d670d3fec66307cb3780886b61f4724eea785da30a028dcee8e99130936e2c7"
+}
